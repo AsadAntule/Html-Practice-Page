@@ -1,0 +1,110 @@
+<html>
+
+<head>
+    <title>HTML Practice Page</title>
+    <style>
+        #maintitle {
+            text-align: center;
+            font-size: 50;
+            text-shadow: 1000;
+        }
+
+        #maintitle:hover {
+            color: blue;
+        }
+
+        #subtitle {
+            color: tan;
+            opacity: 50;
+            letter-spacing: 2;
+        }
+
+        .info {
+            border-radius: round;
+            background-color: burlywood;
+            line-height: 1.5;
+        }
+
+        #para {
+            border: thick;
+            background-color: antiquewhite;
+            transform: rotate(.8deg);
+        }
+
+        hr {
+            width: 1400;
+            height: 8;
+            background-color: red;
+            border-radius: 15%;
+        }
+
+        pre {
+            background-color: darkgreen;
+            font-family: monospace;
+            color: #fff;
+        }
+
+        .food-items {
+            list-style: none;
+            background-color: sandybrown;
+            letter-spacing: 2;
+        }
+
+        #steps {
+            list-style-type: upper-roman;
+            font-weight: bold;
+            letter-spacing: 1;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: coral;
+            text-decoration: underline;
+        }
+
+        div {
+            box-shadow: black;
+            border-radius: 100;
+            border: black;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="maintitle">Main Heading</h1>
+    <h3 id="subtitle">Sub Heading</h3>
+    <p class="info"><b>HTML</b> stands for HyperText Markup Language. <br>
+        Its the <strong>Standard language</strong> used to <i>Create</i> and <i>Structure</i> web pages.</p>
+    <p id="para"><mark>Chemical Formula</mark><br>
+        Water - H<sub>2</sub>O<br><br>
+        <mark>Maths Formula</mark><br>
+        4<sup>2</sup> - 16
+    </p>
+    <hr>
+    <pre>
+This text keeps   spaces
+and line breaks
+exactly as written.
+    </pre>
+    Foods -
+    <ul class="food-items">
+        <li>Burger</li>
+        <li>Pizza</li>
+        <li>French Fries</li>
+    </ul>
+    Steps -
+    <ol id="steps">
+        <li>Turn on the Computer</li>
+        <li>Open The Vs Code</li>
+        <li>Start The Coding</li>
+    </ol>
+    <a href="http://github.com/AsadAntule">Link To My Github Account</a><br>
+    <div>
+        Hello World!!
+    </div>
+</body>
+
+</html>
